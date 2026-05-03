@@ -1,0 +1,80 @@
+/* الثيمات */
+.day-theme {
+    --bg-color: #f4e4bc; /* لون الرمل */
+    --card-bg: #ffffff;
+    --text: #5d4037;
+    --accent: #a0522d;
+    --input-bg: #fffcf5;
+}
+
+.night-theme {
+    --bg-color: #1a1a2e; /* لون الليل */
+    --card-bg: #16213e;
+    --text: #ffffff;
+    --accent: #e94560;
+    --input-bg: #0f3460;
+}
+
+body {
+    background: var(--bg-color);
+    /* خلفية مكتبة بسيطة */
+    background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.1)), url('https://www.transparenttextures.com/patterns/papyrus.png');
+    color: var(--text);
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 40px;
+    transition: 0.5s;
+}
+
+#themeBtn {
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    cursor: pointer;
+    border: 1px solid var(--text);
+    background: transparent;
+    color: var(--text);
+    border-radius: 5px;
+}
+
+.cart-container {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 8px;
+    width: 320px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.items-list h3 { margin-top: 0; border-bottom: 2px solid var(--accent); padding-bottom: 5px; }
+
+.book { display: flex; justify-content: space-between; margin: 10px 0; font-size: 14px; }
+
+.total { text-align: right; font-weight: bold; margin-top: 10px; color: var(--accent); }
+
+hr { margin: 20px 0; border: 0; border-top: 1px solid #ddd; }
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    background: var(--input-bg);
+    color: var(--text);
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.row { display: flex; gap: 10px; }
+
+.pay-btn {
+    width: 100%;
+    padding: 12px;
+    background: var(--accent);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+}
